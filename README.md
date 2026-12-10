@@ -1,6 +1,6 @@
 # Teleios Interactive Website
 
-A static one-page site for teleiosinteractive.com
+A static one-page site for [teleiosinteractive.com](https://teleiosinteractive.com)
 
 ## Files
 
